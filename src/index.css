@@ -1,11 +1,11 @@
 :root {
-  --bg-primary: #150825;
-  --bg-secondary: #200c38;
-  --bg-card: #2e1250;
+  --bg-primary: #0b0e17;
+  --bg-secondary: #15192b;
+  --bg-card: #1f2440;
   --text-primary: #ffffff;
-  --text-secondary: #c0c0e0;
-  --accent: #c47bf0;
-  --accent-glow: rgba(196, 123, 240, 0.3);
+  --text-secondary: #b4b9d6;
+  --accent: #797ef6;
+  --accent-glow: rgba(121, 126, 246, 0.3);
 
   --radius: 24px;
 
